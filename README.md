@@ -99,7 +99,7 @@ plugins\hoi4_plugin_toast\hoi4_plugin_toast.log
 __declspec(dllexport) int __cdecl Hoi4Plugin_GetStatus(char *buf, int cap);
 ```
 
-返回值：`0=OK`、`1=WARN`、`2=FAIL`；`buf` 返回 UTF-8 描述。没有该导出的插件仍可通过日志被 doctor 体检。
+返回值：`0=OK`、`1=WARN`、`2=FAIL`；`buf` 返回 UTF-8 描述。没有该导出的插件仍可通过日志由插件状态检查。
 
 ## 从源码构建
 
